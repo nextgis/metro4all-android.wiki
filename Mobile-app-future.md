@@ -12,7 +12,7 @@ Moscow only yet.
 * break all schemes into more layers to allow switching off all the numbers
 * do not show route summary and barriers info if access-mode is turned off
 
-### Crowdsourcing
+### Crowdsourcing - done
 
 What: allow users to send bug reports for station plans, route, map (?)
 
