@@ -24,7 +24,7 @@ What: allow users to send bug reports for station plans, route, map (?)
 
 What: in addition to selecting exits on the map allow user to select them on the plan
 
-### Timings
+### Timings - done
 
 - time in seconds between stations (from metrocell data)
 - total time on the route
